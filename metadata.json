@@ -1,0 +1,6 @@
+{
+  "name": "Digital Marketing CRM",
+  "description": "A contact and campaign management CRM system for digital marketing agency agents to track leads, pipelines, and interactions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
